@@ -1,0 +1,10 @@
+name: HypixelKB
+version: 1.0.0
+main: TV737.hypixelkb.HypixelKB
+author: TV737
+depend: [ProtocolLib]
+
+commands:
+  hypixelkb:
+    description: HypixelKB 命令
+    usage: /hypixelkb reload
